@@ -1,0 +1,57 @@
+# Ignore common OS files
+.DS_Store
+
+# Ignore Node.js modules
+node_modules/
+
+# Ignore Python virtual environments
+.venv/
+
+# Ignore IDE-specific files
+.vscode/
+
+# Ignore specific directories from the parent folder that are not part of this project
+Arduino/
+C_C++/
+DJrecord/
+DeviceFingerprint.zip
+DeviceFingerprint/
+DspChipLab/
+GitHub/
+JavaScript/
+JupyterNotebook/
+Kotlin/
+LTspice/
+Lexicon/
+MATLAB/
+MachineLearning/
+Music buffer/
+Music/
+Python/
+Spyder/
+Swift/
+Verilog/
+Wordle-Clone-main/
+birthday.zip
+birthday/
+cpp/
+handson-ml3-main/
+matlab_proj/
+pyNTU/
+pyp0f/
+rekordbox/
+二推資料/
+太空科技應用/
+家俱/
+專題演講/
+推甄資料/
+楊條/
+法規/
+法鬥/
+轉出的字體/
+金門/
+金門高中/
+鋰子實驗2/
+鋰子實驗室/
+飼料/
+高速紙箱/
